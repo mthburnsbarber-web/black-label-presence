@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mthburnsbarber-web/black-label-presence",
+  "title": "Black Label Presence",
+  "description": "Local stdio MCP for 57-site durable presence workflows with review and receipts.",
+  "version": "1.0.1",
+  "websiteUrl": "https://github.com/mthburnsbarber-web/black-label-presence",
+  "repository": {
+    "url": "https://github.com/mthburnsbarber-web/black-label-presence",
+    "source": "github",
+    "id": "1375425433"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "black-label-presence",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
